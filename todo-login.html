@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="todo.js"></script>
+    <script src="todo-login.js" defer></script>
+    <title>Login</title>
+</head>
+<body>
+     <div class="block-center">
+     
+  <h2>Todo Login</h2>
+    <p id="debug"></p>
+      <p><span id="page-message">Enter fields and click Save</span></p>
+      <p><span  id= "page-error-message" class="error-head">* required field.</span></p>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username">
+    <br><br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password">
+    <br><br><br>
+
+    <button onclick="loginUser()">Login</button>
+
+    <p>
+        <a href="todo-adduser.html">Click to add new user</a>
+    </p>
+   
+    </div>
+
+    <!-- Scripts are loaded with `defer` in the <head>. -->
+</body>
+</html>

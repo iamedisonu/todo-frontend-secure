@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List Update</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="todo-update.js" defer></script>
+    <script src="todo.js"></script>
+
+  </head>
+  <body>
+    
+
+    <h2>Todo List Update</h2>
+    <div class="block-center">
+      <div id="auth-div"></div>
+
+      <p class="error-head">* required field.</p>
+      <p id="page-message">Enter fields and click Save</p>
+
+      <div class="update-header-area">
+        Name: <input type="text" id="listName" />
+        <button onclick="updateList()">Update</button>
+        <button onclick="deleteList()">Delete</button>
+        <button onclick="window.location.assign('todoapp-list.html')">Lists</button>
+      </div>
+
+      <table class="center" id="item-list-table"></table>
+    </div>
+  </body>
+</html>

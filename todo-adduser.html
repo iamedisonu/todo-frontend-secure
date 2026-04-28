@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="todo-adduser.js" defer></script>
+    <script src="todo.js" defer></script>
+    </head>
+<body>
+    <div class="block-center">
+     
+  <h2>Add User</h2>
+    <p id="debug"></p>
+    <div class="block-center">
+      <p><span id="page-message">Enter fields and click Save</span></p>
+      <p><span  id= "page-error-message" class="error-head">* required field.</span></p>
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName"><span class="error-head"> *</span>
+        <br><br>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName"><span class="error-head"> *</span>
+        <br><br>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username"><span class="error-head"> *</span>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><span class="error-head"> *</span>
+        <br><br><br>
+
+        <button onclick="addUser()">SAVE</button>
+        <button onclick="window.location.assign('todo-login.html')">Cancel</button>
+    </div>
+</body>
+</html>

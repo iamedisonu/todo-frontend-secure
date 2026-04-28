@@ -1,0 +1,12 @@
+{
+  "name": "todoapp-frontend-js",
+  "version": "1.0.0",
+  "description": "This application allows users to create and maintain a list of todoapps. Please visit https://github.com/OC-ComputerScience/todoapp-backend for the backend repository.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
